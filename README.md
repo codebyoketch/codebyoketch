@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Dishon Oketch — full-stack and backend developer, KDS Africa, Kisumu, Kenya" width="100%">
+<img src="assets/banner.svg" alt="Dishon Oketch — full-stack and backend developer, KDS Africa, Kisumu, Kenya" width="100%">
 
 <br>
 
@@ -13,7 +13,7 @@
 
 </div>
 
-<img src="assets/divider.png" alt="" width="100%" height="28">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 I build software for businesses in Kenya, from the first sketch to the server it runs on. I work mostly in **Go** on the backend and **React** on the frontend, and I care about software that works in the field, on weak mobile data and low-end phones, not just on localhost.
 
@@ -129,7 +129,7 @@ Offline desktop billing for water utilities, made for field work where internet 
 | Email | oketch.don.ke@gmail.com |
 | Location | Kisumu, Kenya |
 
-<img src="assets/divider.png" alt="" width="100%" height="28">
+<img src="assets/divider.svg" alt="" width="100%" height="28">
 
 <div align="center">
   <sub><i>"First, solve the problem. Then, write the code."</i></sub>
